@@ -1,4 +1,13 @@
-## Hi there 👋
+### Hi, I'm Titiula 👋
+**CompTIA Security+** certified professional transitioning into **IT Support and Cybersecurity** with 10+ years of high-volume customer service, training, and compliance experience. Proven ability to troubleshoot issues under pressure, communicate clearly with users, and efficiently master new systems.
+
+* 🛡️ **Certifications:** CompTIA Security+ (SY0-701) | Google Cybersecurity Certificate
+* 🔍 **Core Focus:** Tier 1/2 IT Support, Security Operations (SOC), Compliance & Risk Auditing (PCI DSS, GDPR, SOC 1/2)
+
+---
+
+### Featured Hands-On Projects
+* [Security Controls & Compliance Gap Analysis](https://github.com/codeKeeks/cybersecurity-portfolio/tree/main/security-controls-compliance-audit) — Audited 14 administrative, technical, and physical controls against PCI DSS, GDPR, and SOC 1/2 standards.
 
 <!--
 **codeKeeks/codeKeeks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
