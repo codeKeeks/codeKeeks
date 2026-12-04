@@ -9,7 +9,7 @@
 ### Featured Hands-On Projects
 * [Security Controls & Compliance Gap Analysis](https://github.com/codeKeeks/cybersecurity-portfolio/tree/main/security-controls-compliance-audit) — Audited 14 administrative, technical, and physical controls against PCI DSS, GDPR, and SOC 1/2 standards.
 * [Algorithm for File Updates in Python](https://github.com/codeKeeks/cybersecurity-portfolio/tree/main/python-allow-list-updater) — Built a Python script using file handling, lists, and loops to automatically remove unauthorized IP addresses from an allow list.
-
+* [Apply Filters to SQL Queries](https://github.com/codeKeeks/cybersecurity-portfolio/tree/main/sql-query-filtering) — Applied SQL filtering operators (`AND`, `OR`, `NOT`, `LIKE`) across login attempt logs and employee records to investigate after-hours failed logins, date-specific activity, geographic anomalies, and departmental update scope.
 <!--
 **codeKeeks/codeKeeks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
